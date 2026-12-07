@@ -520,12 +520,17 @@ describe("static launch source", () => {
     const headers = read("public/_headers");
     const readme = read("README.md");
     for (const token of [
-      "d72f3fddaee2f6ce6a982ca1c467c4db.js",
-      "1f9d17503219073c8503247d8589db43/invoke.js",
+      "https://abscloud.org/1/d72f3fddaee2f6ce6a982ca1c467c4db",
+      "/21/1f9d17503219073c8503247d8589db43",
       "container-1f9d17503219073c8503247d8589db43",
-      "daf294790afe605ba6ae1c824cadfca5/invoke.js",
-      "2d87868027239001262173826fa2197e.js",
-      "b997538ytg?key=7f5e5731ca40999902193ee46eedbf61",
+      "daf294790afe605ba6ae1c824cadfca5",
+      "/14/2d87868027239001262173826fa2197e",
+      "https://araplhn.org/4/7f5e5731ca40999902193ee46eedbf61",
+      "fe1350520f72731b199637f4072e2bc5",
+      "6ca0eb7cef4d6ffeffb5931635074db2",
+      "2312b4e46c622f1b1d134abf40c6a6c0",
+      "86fd5f8de8c01b63f7f2275b35f715f3",
+      "1f406d46940a7c58b37d598138ffddd8",
     ]) {
       expect(ads).toContain(token);
     }
@@ -536,8 +541,9 @@ describe("static launch source", () => {
     expect(ads).toContain('new Set(["/", "/games/", "/zh/", "/zh/games/"])');
     expect(site).toContain('import { initializeAds } from "./ads"');
     expect(site).toContain("initializeAds();");
-    expect(headers).toContain("https://incompatibletorchvulture.com");
-    expect(headers).toContain("frame-src https:");
+    expect(headers).toContain("https://bauval.org");
+    expect(headers).toContain("https://abscloud.org");
+    expect(headers).toContain("frame-src 'self' https:");
     expect(readme).toContain("Adsterra advertising scripts load only on the production domain");
     expect(read("privacy/index.html")).toContain("third-party advertising supplied by Adsterra");
     expect(read("zh/privacy/index.html")).toContain("由 Adsterra 提供并明确标注的第三方广告");

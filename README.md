@@ -43,7 +43,8 @@ The canonical production host is `https://thechoicervoicer.me`. Deployment verif
 - Microphone access starts only after a user click.
 - Web Audio analysis and scoring happen in the browser.
 - MediaRecorder output is exposed only as a temporary blob URL in the current tab.
-- There is no upload endpoint or account system. Adsterra advertising scripts load only on the production domain; the native and display placements appear on the home and game routes.
+- There is no upload endpoint or account system. Adsterra advertising scripts load only on the production domain, automatically and independently of the analytics choice. Native/display placements and the sponsored Smartlink appear on the English/Chinese home and game routes. Popunder and Social Bar initialize on all production routes. Smartlink remains an explicitly labelled outbound link; loading its placement does not open an advertiser automatically.
+- All ten Adsterra units for website `6009550` were checked on 2026-12-07: Smartlink `30936251`, Popunder `30936247`, Native Banner `30936248`, Social Bar `30936250`, 160×600 `30936249`, 468×60 `32716862`, 300×250 `32716863`, 160×300 `32716864`, 320×50 `32716865`, 728×90 `32716882`. Code URLs are the current dashboard snippets (`bauval.org`, `abscloud.org`, `araplhn.org`). Banner snippets run in independent frames to avoid shared `atOptions` races; a unit starts immediately when its container is wide enough and initializes only once per page. Desktop units wider than a mobile screen are neither loaded nor squeezed.
 - Google Analytics 4 uses Measurement ID `G-4SMXSDGLW2` with Consent Mode defaults that deny analytics and advertising storage until the visitor explicitly allows anonymous analytics. Microphone audio, temporary recordings, player names, and typed text are never included in analytics events.
 
 ## Bilingual scene library

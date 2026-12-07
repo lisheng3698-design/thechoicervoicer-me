@@ -1081,17 +1081,48 @@ h3 {
 
 .ad-showcase__native {
   min-height: 180px;
+  overflow: hidden;
+}
+
+.ad-showcase__content {
+  min-width: 0;
+}
+
+.ad-showcase__banner-strip,
+.ad-showcase__cards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.ad-showcase__banner-strip {
+  margin-bottom: 1.5rem;
+}
+
+.ad-showcase__cards {
+  margin-top: 1.5rem;
+}
+
+.ad-showcase__banner {
+  flex: 0 0 auto;
+  max-width: 100%;
+  margin: 0;
+}
+
+.ad-showcase__banner[hidden] {
+  display: none;
+}
+
+.ad-showcase__banner iframe {
+  display: block;
+  border: 0;
 }
 
 .ad-showcase__rail {
   display: grid;
   justify-items: center;
-}
-
-.ad-showcase__rail-slot {
-  width: 160px;
-  min-height: 600px;
-  overflow: hidden;
 }
 
 .ad-showcase__label {
@@ -1105,6 +1136,7 @@ h3 {
 
 .ad-showcase__smart-link {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
