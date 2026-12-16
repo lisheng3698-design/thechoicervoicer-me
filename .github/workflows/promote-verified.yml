@@ -1,0 +1,40 @@
+name: Publish verified Choicer artifact
+on:
+  push:
+    branches: ['codex/choicer-promote-20261217']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require verified main revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/runs/49868829901 --jq '.head_sha + ":" + .conclusion')" = '1dfc963fe97a93a62c02aaea9732fd66ba1dc1c3:success'
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = '1dfc963fe97a93a62c02aaea9732fd66ba1dc1c3'
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - run: test "$(git rev-parse HEAD)" = 'e94d15a0d543c2259867e3ab7a209fcb9f074e8a'
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-pages
+          github-token: ${{ github.token }}
+          run-id: 49868829901
+          path: ${{ runner.temp }}/verified
+      - name: Overlay tested files and retain earlier assets
+        run: |
+          cd "$RUNNER_TEMP/verified"
+          test "$(cat CNAME)" = 'thechoicervoicer.me'
+          test -f .nojekyll
+          test "$(grep -o '<loc>' sitemap.xml | wc -l)" = 222
+          test -f zh/voice-over-numbers-practice/index.html
+          cp -a . "$GITHUB_WORKSPACE/"
+          cd "$GITHUB_WORKSPACE"
+          git add .
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Publish verified bilingual guides from 1dfc963"
+          git push origin HEAD:refs/heads/gh-pages
