@@ -1,0 +1,1104 @@
+[
+  {
+    "slug": "voice-over-audition-slate-examples",
+    "keyword": "voice over audition slate examples",
+    "zh": "试音报幕示例",
+    "intro": "Give casting the requested identifiers without burying the read.",
+    "zhintro": "用最短的报幕交代选角方指定的信息。",
+    "sample": "Name only: “Mira Lake.” Role requested: “Mira Lake, station clerk, take two.” First line: “The last ferry waits for nobody.”",
+    "zhsample": "仅姓名：“米拉。”要求角色时：“米拉，站务员，第二遍。”首句：“末班船可不等人。”",
+    "review": "A listener can transcribe the name and identify exactly where the character begins.",
+    "zhreview": "听者能写出名字并指出角色从哪里开始。",
+    "limit": "If the notice says no slate, omit it entirely.",
+    "zhlimit": "若要求不报幕，就直接读台词。",
+    "related": [
+      "voice-acting-cover-letter-examples",
+      "voice-acting-callback-preparation"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Underline requested fields."
+      ],
+      [
+        "Isolate",
+        "Cut any unasked biography."
+      ],
+      [
+        "Try",
+        "Say the name conversationally."
+      ],
+      [
+        "Adjust",
+        "Leave a clean beat."
+      ],
+      [
+        "Check",
+        "Enter the clerk’s urgency."
+      ],
+      [
+        "Compare",
+        "Compare against a silent start."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "圈出要求字段。"
+      ],
+      [
+        "拆分",
+        "删掉多余履历。"
+      ],
+      [
+        "尝试",
+        "自然说名字。"
+      ],
+      [
+        "调整",
+        "留一拍空白。"
+      ],
+      [
+        "核对",
+        "切入站务员的急迫。"
+      ],
+      [
+        "比较",
+        "和直接入戏比较。"
+      ]
+    ],
+    "fix": "If the slate sounds like dialogue, record just “Mira Lake” in your everyday speaking voice. Append the same ferry line to both versions. Ask a listener to mark the first acted word without seeing the script.",
+    "zhfix": "若报幕听起来像台词，先以日常语气单录“米拉”。给两版接上相同的末班船台词，请没看稿的人指出第一个入戏的词。",
+    "summary": "Give casting the requested identifiers without burying the read. A listener can transcribe the name and identify exactly where the character begins.",
+    "zhsummary": "用最短的报幕交代选角方指定的信息。听者能写出名字并指出角色从哪里开始。"
+  },
+  {
+    "slug": "voice-over-file-naming-conventions",
+    "keyword": "voice over file naming conventions",
+    "zh": "配音文件命名规范",
+    "intro": "Make a retake sortable by project, language, cue and revision.",
+    "zhintro": "按项目、语言、提示号和版本整理补录。",
+    "sample": "Pattern: show_locale_cue_take_revision.ext. Bay_enUS_007_T02_v01.wav is the second performance. An edit of that take becomes Bay_enUS_007_T02_v02.wav.",
+    "zhsample": "格式为项目_语言_提示号_表演遍次_修订号.扩展名。Bay_zhCN_007_T02_v01.wav 是第二遍；剪辑后改为 Bay_zhCN_007_T02_v02.wav。",
+    "review": "Cue 007 sorts before 010 and both edits retain T02. Reject two different cuts with one name.",
+    "zhreview": "007 排在 010 前，两次剪辑都保留 T02。不同剪辑不能同名。",
+    "limit": "Use the delivery sheet if supplied. Renaming an extension cannot convert audio.",
+    "zhlimit": "优先遵循交付表。更改后缀无法转换音频。",
+    "related": [
+      "voice-over-client-brief-template",
+      "voice-over-punch-and-roll-recording"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Assign a short show code."
+      ],
+      [
+        "Isolate",
+        "Agree on locale spelling."
+      ],
+      [
+        "Try",
+        "Pad 7 to 007."
+      ],
+      [
+        "Adjust",
+        "Increment T for a new read."
+      ],
+      [
+        "Check",
+        "Increment v for an edit."
+      ],
+      [
+        "Compare",
+        "Sort beside cue 010."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "确定项目短码。"
+      ],
+      [
+        "拆分",
+        "统一语言标记。"
+      ],
+      [
+        "尝试",
+        "将7补成007。"
+      ],
+      [
+        "调整",
+        "重读时增加T。"
+      ],
+      [
+        "核对",
+        "剪辑时增加v。"
+      ],
+      [
+        "比较",
+        "和010一起排序。"
+      ]
+    ],
+    "fix": "Try sorting Bay_7, Bay_10 and Bay_2 as plain text. Rebuild them as Bay_007, Bay_010 and Bay_002. If two exports still collide, check whether you changed the performance or only trimmed silence before assigning a number.",
+    "zhfix": "先按文本排列 Bay_7、Bay_10 和 Bay_2，再改成 Bay_007、Bay_010 和 Bay_002。若文件名仍冲突，先判断是换了表演还是只剪掉静音，再决定改哪个编号。",
+    "summary": "Make a retake sortable by project, language, cue and revision. Cue 007 sorts before 010 and both edits retain T02. Reject two different cuts with one name.",
+    "zhsummary": "按项目、语言、提示号和版本整理补录。007 排在 010 前，两次剪辑都保留 T02。不同剪辑不能同名。"
+  },
+  {
+    "slug": "voice-over-client-brief-template",
+    "keyword": "voice over client brief template",
+    "zh": "配音需求简报模板",
+    "intro": "Turn vague direction into an answerable production brief.",
+    "zhintro": "把模糊指令改成可逐项确认的录音需求。",
+    "sample": "Audience: new riders. Action: find the lift. Tone: colleague, no urgency. Copy: “Turn left at the clock.” Duration: four seconds. Output: one dry WAV. Approver: station editor. Due: Friday noon, Shanghai.",
+    "zhsample": "受众：初次乘车的人。行动：找到电梯。语气：同事提醒，不催促。文案：“到钟旁左转。”时长：四秒。交付：一条未处理 WAV。审核：车站编辑。截止：周五上海时间中午。",
+    "review": "Another reader can describe who should do what and deliver the requested file without guessing the deadline.",
+    "zhreview": "另一位朗读者能说明谁要做什么，并准确复述交付要求和截止时间。",
+    "limit": "Flag missing pronunciation or use instructions before recording. This sample does not grant usage rights.",
+    "zhlimit": "发音或用途不清先确认，示例不授予使用权。",
+    "related": [
+      "voice-over-file-naming-conventions",
+      "voice-acting-cover-letter-examples"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Name a listener."
+      ],
+      [
+        "Isolate",
+        "Choose one action."
+      ],
+      [
+        "Try",
+        "Replace “nice” with a relationship."
+      ],
+      [
+        "Adjust",
+        "Time the approved words."
+      ],
+      [
+        "Check",
+        "Specify file and processing."
+      ],
+      [
+        "Compare",
+        "Confirm reviewer and zone."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "明确听众。"
+      ],
+      [
+        "拆分",
+        "确定行动。"
+      ],
+      [
+        "尝试",
+        "用关系代替好听。"
+      ],
+      [
+        "调整",
+        "计时定稿。"
+      ],
+      [
+        "核对",
+        "标明文件与处理。"
+      ],
+      [
+        "比较",
+        "确认审核人与时区。"
+      ]
+    ],
+    "fix": "The sample mentions a lift but the approved sentence only names a clock. Ask whether the destination appears on screen. If it does not, propose “Turn left at the clock for the lift” and get the new wording timed and approved.",
+    "zhfix": "示例提到电梯，但定稿只说了钟。先问画面里能否看见目的地。若看不到，提议改为“到钟旁左转就到电梯”，重新计时并确认文案。",
+    "summary": "Turn vague direction into an answerable production brief. Another reader can describe who should do what and deliver the requested file without guessing the deadline.",
+    "zhsummary": "把模糊指令改成可逐项确认的录音需求。另一位朗读者能说明谁要做什么，并准确复述交付要求和截止时间。"
+  },
+  {
+    "slug": "voice-actor-resume-examples",
+    "keyword": "voice actor resume examples",
+    "zh": "配音演员简历示例",
+    "intro": "Show how a role, production and contribution fit on one credit line.",
+    "zhintro": "用一行写清角色、作品与实际贡献。",
+    "sample": "Fictional layout: Lee Park • Narration • [demo link]. Training project: Harbor Signals · dispatcher · student radio workshop · English. Skill: timed announcements. Contact: [professional inbox].",
+    "zhsample": "虚构格式：小李 · 旁白 · [样音链接]。训练项目：港口信号 / 调度员 / 校园广播工作坊 / 中文。技能：定时播报。联系：[工作邮箱]。",
+    "review": "A reviewer can distinguish a workshop from paid work and find the matching voice sample in one scan.",
+    "zhreview": "读者能分清训练与付费工作，并一眼找到对应样音。",
+    "limit": "Replace every fictional entry. An empty credit section is preferable to invented employment.",
+    "zhlimit": "替换全部虚构条目。没有履历时可以留空。",
+    "related": [
+      "voice-acting-cover-letter-examples",
+      "voice-over-audition-slate-examples"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Lead with the relevant genre."
+      ],
+      [
+        "Isolate",
+        "Link its matching sample."
+      ],
+      [
+        "Try",
+        "Label training projects."
+      ],
+      [
+        "Adjust",
+        "Separate role from producer."
+      ],
+      [
+        "Check",
+        "List demonstrable skills."
+      ],
+      [
+        "Compare",
+        "Check public contact details."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "先写相关类别。"
+      ],
+      [
+        "拆分",
+        "关联对应样音。"
+      ],
+      [
+        "尝试",
+        "标注训练项目。"
+      ],
+      [
+        "调整",
+        "分开角色与制作方。"
+      ],
+      [
+        "核对",
+        "列出能演示的技能。"
+      ],
+      [
+        "比较",
+        "检查公开联系方式。"
+      ]
+    ],
+    "fix": "For a first application, replace the workshop entry with “Independent practice • station announcement • original copy.” Attach a reading of that exact item. Keep a separate list of private projects that you cannot demonstrate publicly.",
+    "zhfix": "首次申请可写“独立练习 · 车站播报 · 原创文案”，配上对应朗读。无法公开演示的私人项目另外记录。",
+    "summary": "Show how a role, production and contribution fit on one credit line. A reviewer can distinguish a workshop from paid work and find the matching voice sample in one scan.",
+    "zhsummary": "用一行写清角色、作品与实际贡献。读者能分清训练与付费工作，并一眼找到对应样音。"
+  },
+  {
+    "slug": "voice-acting-cover-letter-examples",
+    "keyword": "voice acting cover letter examples",
+    "zh": "配音求职信示例",
+    "intro": "Answer a casting notice with a brief, role-specific note.",
+    "zhintro": "针对一条选角要求写一封短笺。",
+    "sample": "Notice: calm depot guide, two takes. “Hello Jo, I read the depot guide as a colleague helping a lost rider. Take two adds a pause before the exit number. Both reads are in [link]. I can attend Thursday’s session. Lee.”",
+    "zhsample": "要求：沉稳的车站向导，两遍。“小乔你好，我把向导演成给迷路旅客指路的同事。第二遍在出口编号前加了停顿。两遍都在[链接]。我周四可以参加录音。小李。”",
+    "review": "Remove the role name. If the rest could fit any casting call, add the specific direction you followed.",
+    "zhreview": "删去角色名后若仍适用任何招募，就补上实际执行的指令。",
+    "limit": "Follow form-only instructions and avoid sending unsolicited attachments.",
+    "zhlimit": "若只收表单就按表单提交，不主动附加文件。",
+    "related": [
+      "voice-actor-resume-examples",
+      "voice-acting-callback-preparation"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Address the casting contact."
+      ],
+      [
+        "Isolate",
+        "Echo the role name."
+      ],
+      [
+        "Try",
+        "Explain one acting choice."
+      ],
+      [
+        "Adjust",
+        "Differentiate the second take."
+      ],
+      [
+        "Check",
+        "Confirm actual availability."
+      ],
+      [
+        "Compare",
+        "Test the requested link."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "称呼选角联系人。"
+      ],
+      [
+        "拆分",
+        "写出角色名。"
+      ],
+      [
+        "尝试",
+        "解释一个表演选择。"
+      ],
+      [
+        "调整",
+        "点明第二遍差异。"
+      ],
+      [
+        "核对",
+        "确认真实档期。"
+      ],
+      [
+        "比较",
+        "检查指定链接。"
+      ]
+    ],
+    "fix": "For a one-take notice, cut the sentence about take two. Try “I left a beat after the platform number so a passenger could write it down.” Open your link signed out and check that only the intended audition is visible.",
+    "zhfix": "只收一遍时，删掉关于第二遍的话。可写“我在站台号后留了一拍，方便旅客记录”。退出账号打开链接，检查是否只显示本次试音。",
+    "summary": "Answer a casting notice with a brief, role-specific note. Remove the role name. If the rest could fit any casting call, add the specific direction you followed.",
+    "zhsummary": "针对一条选角要求写一封短笺。删去角色名后若仍适用任何招募，就补上实际执行的指令。"
+  },
+  {
+    "slug": "voice-acting-callback-preparation",
+    "keyword": "voice acting callback preparation",
+    "zh": "配音复试准备",
+    "intro": "Reproduce the shortlisted read before trying a new direction.",
+    "zhintro": "先还原入选版本，再试新指令。",
+    "sample": "Original: “Your seat is still here.” Welcome an old friend. Callback note: hide disappointment at a late arrival. Keep the welcome on “here” while delaying “still.”",
+    "zhsample": "原句：“你的座位还留着呢。”欢迎老朋友。复试要求：藏住对迟到的不满。“呢”保留欢迎感，“还”稍晚进入。",
+    "review": "Play A, B, A. Both A reads should feel related and only B should suggest a wait.",
+    "zhreview": "按甲乙甲回听，两次甲一致，只有乙暗示等待。",
+    "limit": "Do not replace revised copy with old lines when the callback supplies new sides.",
+    "zhlimit": "复试有新稿时不要用旧词替代。",
+    "related": [
+      "voice-over-audition-slate-examples",
+      "voice-acting-cover-letter-examples"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Locate the submitted take."
+      ],
+      [
+        "Isolate",
+        "Mark the original breath."
+      ],
+      [
+        "Try",
+        "Repeat the welcome."
+      ],
+      [
+        "Adjust",
+        "Isolate the new note."
+      ],
+      [
+        "Check",
+        "Delay just one word."
+      ],
+      [
+        "Compare",
+        "Return to version one."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "找到已提交版本。"
+      ],
+      [
+        "拆分",
+        "标出原换气。"
+      ],
+      [
+        "尝试",
+        "复现欢迎感。"
+      ],
+      [
+        "调整",
+        "单列新要求。"
+      ],
+      [
+        "核对",
+        "只延后一个词。"
+      ],
+      [
+        "比较",
+        "回到第一版。"
+      ]
+    ],
+    "fix": "If the new version sounds angry, keep the words after “still” as warm as the original. Shorten the hesitation until a listener hears disappointment without hearing the welcome turn into a reprimand.",
+    "zhfix": "新版若像发火，就让“还”后面的部分保持原先的温暖。逐渐缩短迟疑，直到听者能听到失望却没有被责备的感觉。",
+    "summary": "Reproduce the shortlisted read before trying a new direction. Play A, B, A. Both A reads should feel related and only B should suggest a wait.",
+    "zhsummary": "先还原入选版本，再试新指令。按甲乙甲回听，两次甲一致，只有乙暗示等待。"
+  },
+  {
+    "slug": "voice-acting-overlapping-dialogue-exercises",
+    "keyword": "voice acting overlapping dialogue exercises",
+    "zh": "对白抢接练习",
+    "intro": "Place an interruption on a cue while keeping both decisions intelligible.",
+    "zhintro": "在指定词上抢接，并保留双方的决定。",
+    "sample": "A: “I booked the early train for Friday.” B enters on “train”: “Change it to Sunday.” A resumes: “Then we lose the discount.”",
+    "zhsample": "甲：“我订了周五早班的火车。”乙在“火车”切入：“改到周日。”甲接：“那就没折扣了。”",
+    "review": "A listener should recover Friday, Sunday and the lost discount. Move the entry later if Friday vanishes.",
+    "zhreview": "听者应能复述周五、周日和失去折扣。若周五听不清，延后抢接。",
+    "limit": "Use separate tracks for this drill. Follow any clean-isolation delivery request.",
+    "zhlimit": "练习用分轨，若要求纯净独轨应按要求交付。",
+    "related": [
+      "voice-acting-walla-exercises",
+      "voice-acting-fourth-wall-break-exercises"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Record A alone."
+      ],
+      [
+        "Isolate",
+        "Mark the train cue."
+      ],
+      [
+        "Try",
+        "Enter B one beat late."
+      ],
+      [
+        "Adjust",
+        "Move B onto the cue."
+      ],
+      [
+        "Check",
+        "Lower A under Sunday."
+      ],
+      [
+        "Compare",
+        "Compare the two dates."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "单录甲。"
+      ],
+      [
+        "拆分",
+        "标出火车。"
+      ],
+      [
+        "尝试",
+        "乙晚一拍入。"
+      ],
+      [
+        "调整",
+        "乙移到提示词。"
+      ],
+      [
+        "核对",
+        "周日处压低甲。"
+      ],
+      [
+        "比较",
+        "比较两个日期。"
+      ]
+    ],
+    "fix": "Try an intentionally early interruption on “booked”. Check which destination details survive. Slide B later without speeding up either track until the correction sounds spontaneous and both dates are clear.",
+    "zhfix": "故意提前到“订了”抢接，检查能听清哪些信息。保持两轨速度，逐步后移乙，直到纠正自然且两个日期清晰。",
+    "summary": "Place an interruption on a cue while keeping both decisions intelligible. A listener should recover Friday, Sunday and the lost discount. Move the entry later if Friday vanishes.",
+    "zhsummary": "在指定词上抢接，并保留双方的决定。听者应能复述周五、周日和失去折扣。若周五听不清，延后抢接。"
+  },
+  {
+    "slug": "voice-acting-walla-exercises",
+    "keyword": "voice acting walla exercises",
+    "zh": "背景人群杂声练习",
+    "intro": "Layer a market crowd around one intelligible foreground line.",
+    "zhintro": "围绕一句清晰的前景台词叠出市场人声。",
+    "sample": "Near stall: “Two pears? The small ones?” Far queue: “Over here, by the basket.” Lead: “Gate three is closing.” Let the stalls thin out on “three.”",
+    "zhsample": "近摊：“两个梨？小的？”远处：“这边，篮子旁。”主声：“三号门要关了。”在“三”处让背景变稀。",
+    "review": "The listener identifies a market and gate three without mistaking the pear order for the announcement.",
+    "zhreview": "听者能辨出市场和三号门，不会把买梨当成通知。",
+    "limit": "Use original lines and consenting voices. Avoid identifiable private conversations.",
+    "zhlimit": "只用原创台词和同意参与的声音，避开可识别的私人谈话。",
+    "related": [
+      "voice-acting-overlapping-dialogue-exercises",
+      "voice-over-headphone-bleed-test"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Record the gate call."
+      ],
+      [
+        "Isolate",
+        "Add a close exchange."
+      ],
+      [
+        "Try",
+        "Space the distant replies."
+      ],
+      [
+        "Adjust",
+        "Stagger repeated starts."
+      ],
+      [
+        "Check",
+        "Thin the number cue."
+      ],
+      [
+        "Compare",
+        "Mute each layer in turn."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "录下关门通知。"
+      ],
+      [
+        "拆分",
+        "加近处问答。"
+      ],
+      [
+        "尝试",
+        "拉开远处回答。"
+      ],
+      [
+        "调整",
+        "错开重复起点。"
+      ],
+      [
+        "核对",
+        "编号处减少杂声。"
+      ],
+      [
+        "比较",
+        "依次静音各层。"
+      ]
+    ],
+    "fix": "If the queue sounds like a chorus, change one reply to “Near the scales?” Leave a gap where the other vendor answers. Replay with the lead muted to hear whether the market continues between announcements.",
+    "zhfix": "若队伍像合唱，把一句改成“秤旁边吗？”给另一位摊主留出回答的空隙。关掉主声，确认通知间隙市场仍在活动。",
+    "summary": "Layer a market crowd around one intelligible foreground line. The listener identifies a market and gate three without mistaking the pear order for the announcement.",
+    "zhsummary": "围绕一句清晰的前景台词叠出市场人声。听者能辨出市场和三号门，不会把买梨当成通知。"
+  },
+  {
+    "slug": "voice-acting-unreliable-narrator-exercises",
+    "keyword": "voice acting unreliable narrator exercises",
+    "zh": "不可靠叙述者练习",
+    "intro": "Let a single contradiction undermine an otherwise credible story.",
+    "zhintro": "用一处矛盾动摇原本可信的叙述。",
+    "sample": "“I never opened the parcel. The ribbon was intact. Besides, the blue cup inside was already cracked when it arrived.” Which detail requires a look inside?",
+    "zhsample": "“我没拆过包裹。丝带还好好的。再说，里面那只蓝杯子送来时就裂了。”哪处细节需要看过里面才知道？",
+    "review": "Keep a version where doubt starts at the cup and the first sentence still sounds plausible.",
+    "zhreview": "保留听到杯子才起疑、首句仍可信的一遍。",
+    "limit": "If suspicion starts on the first word, remove the exaggerated emphasis and repeat.",
+    "zhlimit": "若开口就让人怀疑，去掉夸张重音再试。",
+    "related": [
+      "voice-acting-villain-monologue-exercises",
+      "audiobook-character-bible-template"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "State the denial plainly."
+      ],
+      [
+        "Isolate",
+        "Give the ribbon as proof."
+      ],
+      [
+        "Try",
+        "Rush past blue."
+      ],
+      [
+        "Adjust",
+        "Repeat with a pause before cup."
+      ],
+      [
+        "Check",
+        "Remove any knowing laugh."
+      ],
+      [
+        "Compare",
+        "Ask where trust changed."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "平静否认。"
+      ],
+      [
+        "拆分",
+        "拿丝带作证。"
+      ],
+      [
+        "尝试",
+        "快速带过蓝色。"
+      ],
+      [
+        "调整",
+        "重读时杯子前停顿。"
+      ],
+      [
+        "核对",
+        "去掉故意的笑。"
+      ],
+      [
+        "比较",
+        "询问信任转折点。"
+      ]
+    ],
+    "fix": "Try a control line: “The return label was crooked.” A sealed box can show a label. If listeners doubt that version just as quickly, the voice is revealing the trick before the evidence does.",
+    "zhfix": "对照句改成“退货标签贴歪了”。密封包裹也能看见标签。若听者一样快起疑，说明声音提前暴露了机关。",
+    "summary": "Let a single contradiction undermine an otherwise credible story. Keep a version where doubt starts at the cup and the first sentence still sounds plausible.",
+    "zhsummary": "用一处矛盾动摇原本可信的叙述。保留听到杯子才起疑、首句仍可信的一遍。"
+  },
+  {
+    "slug": "voice-acting-villain-monologue-exercises",
+    "keyword": "voice acting villain monologue exercises",
+    "zh": "反派独白练习",
+    "intro": "Make a fictional antagonist persuasive through a reasonable offer and a hidden cost.",
+    "zhintro": "用看似合理的提议和隐藏的代价塑造反派。",
+    "sample": "“I saved a chair for every artist in this city. A warm room, fresh paint, no rent. All I ask is that every portrait wear my face. Shall we start with yours?”",
+    "zhsample": "“我给城里每位画家都留了椅子。暖屋，新颜料，免租。只求每幅肖像都画我的脸。就从你的开始？”",
+    "review": "Ask what the artist gains and what freedom disappears. Both answers should come from the delivery and words.",
+    "zhreview": "问画家得到什么又失去什么自由，答案应能从台词和表达中找出。",
+    "limit": "Use a comfortable speaking voice. The character needs no forced growl or borrowed catchphrase.",
+    "zhlimit": "保持自然说话，无需压嗓或借用名句。",
+    "related": [
+      "voice-acting-unreliable-narrator-exercises",
+      "voice-acting-fourth-wall-break-exercises"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Welcome one artist."
+      ],
+      [
+        "Isolate",
+        "List the gifts lightly."
+      ],
+      [
+        "Try",
+        "Pause after rent."
+      ],
+      [
+        "Adjust",
+        "Minimize the condition."
+      ],
+      [
+        "Check",
+        "Aim the question personally."
+      ],
+      [
+        "Compare",
+        "Compare a generous reading."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "欢迎一位画家。"
+      ],
+      [
+        "拆分",
+        "轻松列出好处。"
+      ],
+      [
+        "尝试",
+        "免租后停顿。"
+      ],
+      [
+        "调整",
+        "淡化条件。"
+      ],
+      [
+        "核对",
+        "对准个人提问。"
+      ],
+      [
+        "比较",
+        "比较慷慨版本。"
+      ]
+    ],
+    "fix": "Replace the portrait condition with “Please wash the brushes.” Keep your delivery identical. If the ordinary request still sounds menacing, relax the invitation and let the original demand carry more of the scene.",
+    "zhfix": "把肖像条件换成“请把画笔洗干净”，保持说法一致。若普通请求也很吓人，就放松邀请的语气，让原本的要求发挥作用。",
+    "summary": "Make a fictional antagonist persuasive through a reasonable offer and a hidden cost. Ask what the artist gains and what freedom disappears. Both answers should come from the delivery and words.",
+    "zhsummary": "用看似合理的提议和隐藏的代价塑造反派。问画家得到什么又失去什么自由，答案应能从台词和表达中找出。"
+  },
+  {
+    "slug": "voice-acting-fourth-wall-break-exercises",
+    "keyword": "voice acting fourth wall break exercises",
+    "zh": "打破第四面墙练习",
+    "intro": "Switch from a scene partner to the audience and back in three lines.",
+    "zhintro": "三句话中从对手切到观众，再回到场内。",
+    "sample": "To host: “Wonderful soup.” To audience: “That was my third spoonful of hot water.” Back to host: “May I have the recipe?”",
+    "zhsample": "对主人：“汤真好。”对观众：“这已经是第三勺热水了。”再对主人：“能给我食谱吗？”",
+    "review": "A listener should mark exactly two changes of addressee and identify the middle sentence as private.",
+    "zhreview": "听者应能标出两次对象切换，指出中句是私下说的。",
+    "limit": "Keep microphone distance steady. A level drop alone can sound like a recording fault.",
+    "zhlimit": "保持麦距，单纯变小声容易被误听为录音故障。",
+    "related": [
+      "voice-acting-overlapping-dialogue-exercises",
+      "voice-acting-villain-monologue-exercises"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Place the host nearby."
+      ],
+      [
+        "Isolate",
+        "Play sincere gratitude."
+      ],
+      [
+        "Try",
+        "Let the audience in."
+      ],
+      [
+        "Adjust",
+        "Shorten the aside."
+      ],
+      [
+        "Check",
+        "Restore the opening rhythm."
+      ],
+      [
+        "Compare",
+        "Replay without visuals."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "设定主人位置。"
+      ],
+      [
+        "拆分",
+        "真心道谢。"
+      ],
+      [
+        "尝试",
+        "把观众当知己。"
+      ],
+      [
+        "调整",
+        "缩短旁白。"
+      ],
+      [
+        "核对",
+        "恢复开头节奏。"
+      ],
+      [
+        "比较",
+        "只听声音复查。"
+      ]
+    ],
+    "fix": "Read the middle sentence directly to the host once. That makes it a complaint. Now share it with a spectator who has tasted the soup too. Check whether the final polite question feels like a return to the table.",
+    "zhfix": "先对主人说中句，它就成了抱怨。再向也尝过汤的观众分享这句话。检查最后的礼貌提问是否像回到餐桌。",
+    "summary": "Switch from a scene partner to the audience and back in three lines. A listener should mark exactly two changes of addressee and identify the middle sentence as private.",
+    "zhsummary": "三句话中从对手切到观众，再回到场内。听者应能标出两次对象切换，指出中句是私下说的。"
+  },
+  {
+    "slug": "voice-over-numbers-practice",
+    "keyword": "voice over numbers practice",
+    "zh": "配音数字朗读练习",
+    "intro": "Separate quantities, identifiers and ranges before reading a dense announcement.",
+    "zhintro": "先分辨数量、编号和区间，再读密集播报。",
+    "sample": "“Route 04 covers 2.5 km in 12–15 minutes.” House reading: “Route zero four covers two point five kilometers in twelve to fifteen minutes.”",
+    "zhsample": "“04 线全程 2.5 公里，用时 12–15 分钟。”约定读法：“零四线全程二点五公里，用时十二到十五分钟。”",
+    "review": "A transcript must preserve 04, 2.5 km and both time limits. A missing zero changes the recorded code.",
+    "zhreview": "听写应保留04、2.5公里和两个时间端点，漏零会改变编号。",
+    "limit": "Confirm house style for identifiers. A dash may also mark a minus sign in other copy.",
+    "zhlimit": "编号按项目约定，其他文案中的横线也可能表示负号。",
+    "related": [
+      "voice-over-audition-slate-examples",
+      "voice-over-client-brief-template"
+    ],
+    "drills": [
+      [
+        "Prepare",
+        "Circle the route code."
+      ],
+      [
+        "Isolate",
+        "Preserve the leading zero."
+      ],
+      [
+        "Try",
+        "Expand the decimal."
+      ],
+      [
+        "Adjust",
+        "Attach the distance unit."
+      ],
+      [
+        "Check",
+        "Voice the range connector."
+      ],
+      [
+        "Compare",
+        "Dictate back into digits."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "圈出线路编号。"
+      ],
+      [
+        "拆分",
+        "保留开头零。"
+      ],
+      [
+        "尝试",
+        "拆读小数。"
+      ],
+      [
+        "调整",
+        "连读距离单位。"
+      ],
+      [
+        "核对",
+        "读出区间连接词。"
+      ],
+      [
+        "比较",
+        "听写回数字。"
+      ]
+    ],
+    "fix": "Change only the distance to 2.05 km. Say “two point zero five” and compare the two dictations. If a listener writes 2.5 twice, separate the decimal digits without pausing between the number and its unit.",
+    "zhfix": "只把距离改为2.05公里。读出“二点零五”，比较两次听写。若都写成2.5，拉开小数位的发音，数值和单位仍连读。",
+    "summary": "Separate quantities, identifiers and ranges before reading a dense announcement. A transcript must preserve 04, 2.5 km and both time limits. A missing zero changes the recorded code.",
+    "zhsummary": "先分辨数量、编号和区间，再读密集播报。听写应保留04、2.5公里和两个时间端点，漏零会改变编号。"
+  },
+  {
+    "slug": "voice-over-punch-and-roll-recording",
+    "keyword": "voice over punch and roll recording",
+    "zh": "预听接录练习",
+    "intro": "Rejoin a narration at a marked word after listening to the previous phrase.",
+    "zhintro": "预听前一句后，从标记词接入新录音。",
+    "sample": "Guide track: “The bell rang twice. [IN] Mara opened the east window.” Replace east with west. Keep the bell sentence as the lead-in and resume at Mara.",
+    "zhsample": "引导轨：“钟响了两次。[入] 玛拉打开东窗。”把东改为西。保留钟声句，从玛拉接入。",
+    "review": "The bell sentence plays once, Mara has a clean onset and only west remains. Undo a clipped entrance on the practice copy.",
+    "zhreview": "钟声句仅一次，玛拉起音完整，方向只剩西。若切掉起音，在练习副本上撤销。",
+    "limit": "Use a recorder with pre-roll and punch support. Keep the source intact because overwrite behavior varies.",
+    "zhlimit": "使用支持预听和接录的设备。覆盖行为各异，保留原始文件。",
+    "related": [
+      "voice-over-headphone-bleed-test",
+      "voice-over-file-naming-conventions"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Save a separate practice take."
+      ],
+      [
+        "Isolate",
+        "Mark Mara as the entry."
+      ],
+      [
+        "Try",
+        "Set pre-roll to hear the bell sentence."
+      ],
+      [
+        "Adjust",
+        "Match the previous cadence."
+      ],
+      [
+        "Check",
+        "Record through west window."
+      ],
+      [
+        "Compare",
+        "Listen across the join twice."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "保存独立练习版本。"
+      ],
+      [
+        "拆分",
+        "标出玛拉的起点。"
+      ],
+      [
+        "尝试",
+        "设置预听覆盖钟声句。"
+      ],
+      [
+        "调整",
+        "跟上前句节奏。"
+      ],
+      [
+        "核对",
+        "录完西窗。"
+      ],
+      [
+        "比较",
+        "跨接点听两遍。"
+      ]
+    ],
+    "fix": "If you hear “Mara Mara”, the old entry probably survived alongside the new one. Solo the original and replacement separately. Move the join before the first M on a duplicate, then check the entire sentence in context.",
+    "zhfix": "若听到两次“玛拉”，旧起音可能残留。分别独听原轨和替换轨。在副本上把接点移到首个音节前，再结合全句复核。",
+    "summary": "Rejoin a narration at a marked word after listening to the previous phrase. The bell sentence plays once, Mara has a clean onset and only west remains. Undo a clipped entrance on the practice copy.",
+    "zhsummary": "预听前一句后，从标记词接入新录音。钟声句仅一次，玛拉起音完整，方向只剩西。若切掉起音，在练习副本上撤销。"
+  },
+  {
+    "slug": "voice-over-headphone-bleed-test",
+    "keyword": "voice over headphone bleed test",
+    "zh": "耳机漏音对照测试",
+    "intro": "Find out whether a headphone cue reaches an open microphone.",
+    "zhintro": "检查耳机提示音是否进入麦克风录音。",
+    "sample": "Record two quiet intervals at one gain. A: headphones muted. B: play a private cue saying “mint, mint, plum” at normal monitoring level. Stay silent throughout.",
+    "zhsample": "固定增益录两段安静片段。甲：耳机静音。乙：以平时监听音量播放自录的“薄荷、薄荷、梅子”。全程不说话。",
+    "review": "If the three syllable groups repeat only in B, check direct routing first. A reduction after reseating suggests acoustic leakage.",
+    "zhreview": "若只有乙重复三组词，先排查直接内录。调整耳罩后减弱，提示可能是声学漏音。",
+    "limit": "Do not increase playback to force a result. An inconclusive test cannot establish isolation.",
+    "zhlimit": "不要为制造结果调高音量。结果不明确时无法确认隔音效果。",
+    "related": [
+      "voice-over-punch-and-roll-recording",
+      "voice-acting-walla-exercises"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Disable speakers."
+      ],
+      [
+        "Isolate",
+        "Keep the microphone still."
+      ],
+      [
+        "Try",
+        "Capture muted A."
+      ],
+      [
+        "Adjust",
+        "Capture cue B."
+      ],
+      [
+        "Check",
+        "Solo the microphone track."
+      ],
+      [
+        "Compare",
+        "Repeat with a better ear seal."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "关闭外放。"
+      ],
+      [
+        "拆分",
+        "固定麦克风。"
+      ],
+      [
+        "尝试",
+        "录下静音甲。"
+      ],
+      [
+        "调整",
+        "录下有提示音的乙。"
+      ],
+      [
+        "核对",
+        "独听麦克风轨。"
+      ],
+      [
+        "比较",
+        "贴合耳罩再测。"
+      ]
+    ],
+    "fix": "If the cue remains equally clear with the headphones disconnected, inspect the recording input for a playback mix. Select the microphone alone and repeat A and B before blaming the ear pads.",
+    "zhfix": "拔掉耳机后提示音仍一样清楚，就检查录音输入是否混入播放声。仅选麦克风重测甲乙，再判断耳垫问题。",
+    "summary": "Find out whether a headphone cue reaches an open microphone. If the three syllable groups repeat only in B, check direct routing first. A reduction after reseating suggests acoustic leakage.",
+    "zhsummary": "检查耳机提示音是否进入麦克风录音。若只有乙重复三组词，先排查直接内录。调整耳罩后减弱，提示可能是声学漏音。"
+  },
+  {
+    "slug": "audiobook-character-bible-template",
+    "keyword": "audiobook character bible template",
+    "zh": "有声书角色档案模板",
+    "intro": "Build a reusable voice reference that survives long gaps between chapters.",
+    "zhintro": "建立跨章节、间隔多日仍能复现的声音档案。",
+    "sample": "Name: Ora. First cue: chapter 2, line 8. Anchor: “Set a cup aside.” Pace: measured, clipped endings. Listener: younger sibling. Change: chapter 9, longer vowels after reconciliation. Reference: Ora_C02_L08.wav.",
+    "zhsample": "姓名：奥拉。初见：第2章第8行。锚句：“留个杯子。”节奏：平稳、收尾短。对象：弟弟。变化：第9章和解后延长元音。参考：Ora_C02_L08.wav。",
+    "review": "Compare chapter two and nine blind. A listener should recognize Ora and hear a change in endings without losing the measured pace.",
+    "zhreview": "盲听两章，听者能认出奥拉并听到收尾变化，整体节奏仍平稳。",
+    "limit": "Keep private manuscript references off public sheets. Use only material you may record.",
+    "zhlimit": "不在公开表里放私稿信息，只使用有权录制的内容。",
+    "related": [
+      "voice-acting-unreliable-narrator-exercises",
+      "voice-over-punch-and-roll-recording"
+    ],
+    "unit": "step",
+    "drills": [
+      [
+        "Prepare",
+        "Index the first line."
+      ],
+      [
+        "Isolate",
+        "Save an original anchor."
+      ],
+      [
+        "Try",
+        "Describe two audible traits."
+      ],
+      [
+        "Adjust",
+        "Record the relationship."
+      ],
+      [
+        "Check",
+        "Log the chapter change."
+      ],
+      [
+        "Compare",
+        "Recreate the anchor next day."
+      ]
+    ],
+    "zhdrills": [
+      [
+        "准备",
+        "索引首句。"
+      ],
+      [
+        "拆分",
+        "保存原创锚句。"
+      ],
+      [
+        "尝试",
+        "写出两种声音特征。"
+      ],
+      [
+        "调整",
+        "记录人物关系。"
+      ],
+      [
+        "核对",
+        "标记变化章节。"
+      ],
+      [
+        "比较",
+        "次日复现锚句。"
+      ]
+    ],
+    "fix": "Add a second entry for Ora’s sibling using the same anchor, a quicker pace and unfinished endings. Shuffle the two samples. If you rely on the filename to identify Ora, revise the cue description and test again.",
+    "zhfix": "为奥拉的弟弟另建一条，用相同锚句、较快语速和悬停的尾音。打乱两条样音。若要看文件名才能认出奥拉，就修改提示描述再测。",
+    "summary": "Build a reusable voice reference that survives long gaps between chapters. Compare chapter two and nine blind. A listener should recognize Ora and hear a change in endings without losing the measured pace.",
+    "zhsummary": "建立跨章节、间隔多日仍能复现的声音档案。盲听两章，听者能认出奥拉并听到收尾变化，整体节奏仍平稳。"
+  }
+]

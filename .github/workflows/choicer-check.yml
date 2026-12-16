@@ -14,13 +14,15 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
+      - run: python3 scripts/check-dec17.py
       - run: npm test
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: |
           npm run preview -- --host 127.0.0.1 --strictPort &
           curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:4173/ -o /dev/null
-          npm run test:e2e
+          PRACTICE_BATCH_DATE=2026-12-17 npm run test:e2e -- practice.spec.ts --workers=4
+          npm run test:e2e -- --workers=4
       - uses: actions/upload-artifact@v4
         with:
           name: verified-pages

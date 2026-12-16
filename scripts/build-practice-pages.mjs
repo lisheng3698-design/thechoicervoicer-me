@@ -19,7 +19,7 @@ for (const page of pages) {
     const intro = chinese ? page.zhintro : page.intro;
     const review = chinese ? page.zhreview : page.review;
     const limit = chinese ? page.zhlimit : page.limit;
-    const description = chinese ? `${page.zh}：六项原创练习、示例文本、回听标准与进度自查。${page.zhintro}` : `${page.unit === "step" ? "Follow six practical steps for" : "Practice six"} ${page.keyword} with an original example, review criteria, clear limits, and a local progress checklist.`;
+    const description = page.summary ? (chinese ? page.zhsummary : page.summary) : chinese ? `${page.zh}：六项原创练习、示例文本、回听标准与进度自查。${page.zhintro}` : `${page.unit === "step" ? "Follow six practical steps for" : "Practice six"} ${page.keyword} with an original example, review criteria, clear limits, and a local progress checklist.`;
     const questions = [
       [chinese ? `${page.zh}怎样算完成？` : `How should I review ${page.keyword}?`, review],
       [chinese ? `这套${page.zh}有哪些边界？` : `What are the limits of ${page.keyword}?`, limit],
@@ -85,8 +85,16 @@ for (const page of pages) {
         .replaceAll("Read the example and limits before starting, keep a baseline, and work through the six steps above. Make two takes with a recording device you control and note the specific change privately. On playback, check that information remains intact before judging expressive choices. Stop if uncomfortable; no audio upload is needed.", "Read the original example and limits, then work through the six steps using your own notes and any equipment required by the task. Keep a baseline or current version and check the stated result before marking a step complete. The checklist records your progress locally; it does not inspect files, judge audio, or perform the task for you.")
         .replaceAll("先读示例与边界，保留基准录音，再完成上方六项。用自己控制的录音设备录两次，把改变的位置写在个人笔记里。回听先检查信息是否完整，再判断表达选择。若有不适，立即停止；不需要上传任何音频。", "先读原创示例与使用边界，再用自己的笔记和任务所需设备完成六项步骤。保留基准或当前版本，核对专属结果后再勾选。清单仅在本地记录进度，不检测文件、评价音频或自动代做任务。");
     }
-    if (page.unit === "step") {
+    if (page.unit === "step" || page.summary) {
       output = output.replace('<div class="faq-grid">', `<p><a href="${prefix}voice-work-guides/">${chinese ? "查看全部配音工作指南" : "Explore all voice work guides"}</a></p><div class="faq-grid">`);
+    }
+    if (page.fix) {
+      const example = chinese ? page.zhsample : page.sample;
+      const repair = chinese ? page.zhfix : page.fix;
+      output = output.replace('<div class="hero__actions">', `<p class="studio-example">${escape(example)}</p><div class="hero__actions">`)
+        .replace(/<div class="card-grid"><article class="info-card"><h3>[^]*?<\/div><\/div><\/section>\n<section class="section container"><div class="section-heading"><div><p class="eyebrow">(?=继续练习|Continue training)/, (match) =>
+          match.startsWith('<div class="card-grid"><article class="info-card"><h3>Too many') || match.includes('一次改变太多')
+            ? `<article class="info-card"><h3>${chinese ? "对照测试" : "Try a control"} </h3><p>${escape(repair)}</p></article></div></section>\n<section class="section container"><div class="section-heading"><div><p class="eyebrow">` : match);
     }
     if (page.extra) {
       const extra = chinese ? page.extra.zh : page.extra.en;
