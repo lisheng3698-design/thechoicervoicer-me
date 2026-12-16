@@ -1,0 +1,317 @@
+[
+  {
+    "keyword": "voice over audition slate examples",
+    "canonical": "https://thechoicervoicer.me/voice-over-audition-slate-examples/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-over-audition-slate-examples/",
+    "kd": 22.1,
+    "queryId": 1000000602336,
+    "computedAt": 1797444103,
+    "cache": "serp:miss domain:9/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Introduce a take within a casting brief",
+    "serp": [
+      "youtube.com",
+      "backstage.com",
+      "youtube.com"
+    ],
+    "decision": "Give casting the requested identifiers without burying the read.",
+    "acceptance": "A listener can transcribe the name and identify exactly where the character begins.",
+    "boundary": "If the notice says no slate, omit it entirely.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice over file naming conventions",
+    "canonical": "https://thechoicervoicer.me/voice-over-file-naming-conventions/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-over-file-naming-conventions/",
+    "kd": 3.6,
+    "queryId": 1000000602338,
+    "computedAt": 1797444114,
+    "cache": "serp:miss domain:5/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Encode client scene and version in filenames",
+    "serp": [
+      "reddit.com",
+      "movielabs.com",
+      "airwiggles.com"
+    ],
+    "decision": "Make a retake sortable by project, language, cue and revision.",
+    "acceptance": "Cue 007 sorts before 010 and both edits retain T02. Reject two different cuts with one name.",
+    "boundary": "Use the delivery sheet if supplied. Renaming an extension cannot convert audio.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice over client brief template",
+    "canonical": "https://thechoicervoicer.me/voice-over-client-brief-template/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-over-client-brief-template/",
+    "kd": 8.8,
+    "queryId": 1000000602342,
+    "computedAt": 1797444126,
+    "cache": "serp:miss domain:6/9",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Collect audience tone and output constraints",
+    "serp": [
+      "bigmouthvoices.com",
+      "anthonypicavo.com",
+      "voices.com"
+    ],
+    "decision": "Turn vague direction into an answerable production brief.",
+    "acceptance": "Another reader can describe who should do what and deliver the requested file without guessing the deadline.",
+    "boundary": "Flag missing pronunciation or use instructions before recording. This sample does not grant usage rights.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice actor resume examples",
+    "canonical": "https://thechoicervoicer.me/voice-actor-resume-examples/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-actor-resume-examples/",
+    "kd": 33,
+    "queryId": 1000000602343,
+    "computedAt": 1797444134,
+    "cache": "serp:miss domain:6/7",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Organize verifiable credits for a role",
+    "serp": [
+      "backstage.com",
+      "reddit.com",
+      "natashamarchewka.com"
+    ],
+    "decision": "Show how a role, production and contribution fit on one credit line.",
+    "acceptance": "A reviewer can distinguish a workshop from paid work and find the matching voice sample in one scan.",
+    "boundary": "Replace every fictional entry. An empty credit section is preferable to invented employment.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting cover letter examples",
+    "canonical": "https://thechoicervoicer.me/voice-acting-cover-letter-examples/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-cover-letter-examples/",
+    "kd": 31.5,
+    "queryId": 1000000602344,
+    "computedAt": 1797444142,
+    "cache": "serp:miss domain:8/8",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Respond to a specific casting notice",
+    "serp": [
+      "backstage.com",
+      "reddit.com",
+      "actingstudiochicago.com"
+    ],
+    "decision": "Answer a casting notice with a brief, role-specific note.",
+    "acceptance": "Remove the role name. If the rest could fit any casting call, add the specific direction you followed.",
+    "boundary": "Follow form-only instructions and avoid sending unsolicited attachments.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting callback preparation",
+    "canonical": "https://thechoicervoicer.me/voice-acting-callback-preparation/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-callback-preparation/",
+    "kd": 26.2,
+    "queryId": 1000000602345,
+    "computedAt": 1797444150,
+    "cache": "serp:miss domain:9/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Compare requested adjustments with the original read",
+    "serp": [
+      "johnkovacevich.medium.com",
+      "castingnetworks.com",
+      "voices.com"
+    ],
+    "decision": "Reproduce the shortlisted read before trying a new direction.",
+    "acceptance": "Play A, B, A. Both A reads should feel related and only B should suggest a wait.",
+    "boundary": "Do not replace revised copy with old lines when the callback supplies new sides.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting overlapping dialogue exercises",
+    "canonical": "https://thechoicervoicer.me/voice-acting-overlapping-dialogue-exercises/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-overlapping-dialogue-exercises/",
+    "kd": 17.1,
+    "queryId": 1000000602346,
+    "computedAt": 1797444159,
+    "cache": "serp:miss domain:8/9",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Plan interruption and overlap cues",
+    "serp": [
+      "youtube.com",
+      "jwsoundgroup.net",
+      "reddit.com"
+    ],
+    "decision": "Place an interruption on a cue while keeping both decisions intelligible.",
+    "acceptance": "A listener should recover Friday, Sunday and the lost discount. Move the entry later if Friday vanishes.",
+    "boundary": "Use separate tracks for this drill. Follow any clean-isolation delivery request.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting walla exercises",
+    "canonical": "https://thechoicervoicer.me/voice-acting-walla-exercises/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-walla-exercises/",
+    "kd": 35,
+    "queryId": 1000000602335,
+    "computedAt": 1797444087,
+    "cache": "serp:miss domain:10/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Layer original background crowd conversation",
+    "serp": [
+      "voiceovervoiceactor.com",
+      "skillshare.com",
+      "soundclass.weebly.com"
+    ],
+    "decision": "Layer a market crowd around one intelligible foreground line.",
+    "acceptance": "The listener identifies a market and gate three without mistaking the pear order for the announcement.",
+    "boundary": "Use original lines and consenting voices. Avoid identifiable private conversations.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting unreliable narrator exercises",
+    "canonical": "https://thechoicervoicer.me/voice-acting-unreliable-narrator-exercises/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-unreliable-narrator-exercises/",
+    "kd": 16.7,
+    "queryId": 1000000602352,
+    "computedAt": 1797444237,
+    "cache": "serp:miss domain:10/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Contrast narration with an original scene",
+    "serp": [
+      "facebook.com",
+      "reddit.com",
+      "facebook.com"
+    ],
+    "decision": "Let a single contradiction undermine an otherwise credible story.",
+    "acceptance": "Keep a version where doubt starts at the cup and the first sentence still sounds plausible.",
+    "boundary": "If suspicion starts on the first word, remove the exaggerated emphasis and repeat.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting villain monologue exercises",
+    "canonical": "https://thechoicervoicer.me/voice-acting-villain-monologue-exercises/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-villain-monologue-exercises/",
+    "kd": 30.1,
+    "queryId": 1000000602354,
+    "computedAt": 1797444247,
+    "cache": "serp:miss domain:9/9",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Build a persuasive fictional antagonist",
+    "serp": [
+      "reddit.com",
+      "edgestudio.com",
+      "tiktok.com"
+    ],
+    "decision": "Make a fictional antagonist persuasive through a reasonable offer and a hidden cost.",
+    "acceptance": "Ask what the artist gains and what freedom disappears. Both answers should come from the delivery and words.",
+    "boundary": "Use a comfortable speaking voice. The character needs no forced growl or borrowed catchphrase.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice acting fourth wall break exercises",
+    "canonical": "https://thechoicervoicer.me/voice-acting-fourth-wall-break-exercises/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-acting-fourth-wall-break-exercises/",
+    "kd": 30.1,
+    "queryId": 1000000602355,
+    "computedAt": 1797444262,
+    "cache": "serp:miss domain:8/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Shift addressee from character to audience",
+    "serp": [
+      "voice123.com",
+      "facebook.com",
+      "facebook.com"
+    ],
+    "decision": "Switch from a scene partner to the audience and back in three lines.",
+    "acceptance": "A listener should mark exactly two changes of addressee and identify the middle sentence as private.",
+    "boundary": "Keep microphone distance steady. A level drop alone can sound like a recording fault.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice over numbers practice",
+    "canonical": "https://thechoicervoicer.me/voice-over-numbers-practice/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-over-numbers-practice/",
+    "kd": 14.4,
+    "queryId": 1000000602356,
+    "computedAt": 1797444275,
+    "cache": "serp:miss domain:9/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Read units decimals and ranges",
+    "serp": [
+      "voiceathome.com",
+      "youtube.com",
+      "facebook.com"
+    ],
+    "decision": "Separate quantities, identifiers and ranges before reading a dense announcement.",
+    "acceptance": "A transcript must preserve 04, 2.5 km and both time limits. A missing zero changes the recorded code.",
+    "boundary": "Confirm house style for identifiers. A dash may also mark a minus sign in other copy.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice over punch and roll recording",
+    "canonical": "https://thechoicervoicer.me/voice-over-punch-and-roll-recording/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-over-punch-and-roll-recording/",
+    "kd": 4.2,
+    "queryId": 1000000602358,
+    "computedAt": 1797444301,
+    "cache": "serp:miss domain:8/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Practice resuming from a playback cue",
+    "serp": [
+      "suchavoice.com",
+      "cchogan.com",
+      "youtube.com"
+    ],
+    "decision": "Rejoin a narration at a marked word after listening to the previous phrase.",
+    "acceptance": "The bell sentence plays once, Mara has a clean onset and only west remains. Undo a clipped entrance on the practice copy.",
+    "boundary": "Use a recorder with pre-roll and punch support. Keep the source intact because overwrite behavior varies.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "voice over headphone bleed test",
+    "canonical": "https://thechoicervoicer.me/voice-over-headphone-bleed-test/",
+    "mirror": "https://thechoicervoicer.me/zh/voice-over-headphone-bleed-test/",
+    "kd": 29.8,
+    "queryId": 1000000602359,
+    "computedAt": 1797444314,
+    "cache": "serp:miss domain:10/10",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Compare isolated playback leakage",
+    "serp": [
+      "youtube.com",
+      "tiktok.com",
+      "rtings.com"
+    ],
+    "decision": "Find out whether a headphone cue reaches an open microphone.",
+    "acceptance": "If the three syllable groups repeat only in B, check direct routing first. A reduction after reseating suggests acoustic leakage.",
+    "boundary": "Do not increase playback to force a result. An inconclusive test cannot establish isolation.",
+    "evidence": "artifacts/daily1217/all.json"
+  },
+  {
+    "keyword": "audiobook character bible template",
+    "canonical": "https://thechoicervoicer.me/audiobook-character-bible-template/",
+    "mirror": "https://thechoicervoicer.me/zh/audiobook-character-bible-template/",
+    "kd": 13.4,
+    "queryId": 1000000602360,
+    "computedAt": 1797444326,
+    "cache": "serp:miss domain:9/9",
+    "quota": "unavailable",
+    "ahrefs": "默认跳过（用户未要求）",
+    "intent": "Track character choices across chapters",
+    "serp": [
+      "voiceoverangela.com",
+      "reddit.com",
+      "elizabethspanncraig.com"
+    ],
+    "decision": "Build a reusable voice reference that survives long gaps between chapters.",
+    "acceptance": "Compare chapter two and nine blind. A listener should recognize Ora and hear a change in endings without losing the measured pace.",
+    "boundary": "Keep private manuscript references off public sheets. Use only material you may record.",
+    "evidence": "artifacts/daily1217/all.json"
+  }
+]
